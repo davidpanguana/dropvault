@@ -31,3 +31,24 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Dropvault: Enviroment variables and secrets ###
+.env
+.env*
+!.env.example
+
+### Logs ###
+*.log
+logs/
+
+### Java ###
+*.class
+
+### Operating System ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### Temporary Files ###
+*.tmp
+*.temp
